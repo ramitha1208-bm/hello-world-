@@ -254,7 +254,31 @@ color:var(--muted);font-size:11px;display:flex;justify-content:space-between;gap
 </header>
 
 <main>
-<section class="hero" id="home">
+<section class="panel searchable" id="student-account">
+  <h2>🔐 Student Account</h2>
+  <p>Create an account or log in</p>
+
+  <div id="authMessage"></div>
+
+  <form id="registerForm">
+    <h3>Create Account</h3>
+    <input type="email" id="registerEmail" placeholder="Email address" required>
+    <input type="password" id="registerPassword" placeholder="Password (minimum 6 characters)" minlength="6" required>
+    <button type="submit">Register</button>
+  </form>
+
+  <hr>
+
+  <form id="loginForm">
+    <h3>Login</h3>
+    <input type="email" id="loginEmail" placeholder="Email address" required>
+    <input type="password" id="loginPassword" placeholder="Password" required>
+    <button type="submit">Login</button>
+  </form>
+
+  <button type="button" id="logoutButton" hidden>Logout</button>
+</section>
+ <section class="hero" id="home">
   <div class="hero-content">
     <p class="eyebrow">WELCOME TO YOUR CAMPUS</p>
     <h1>Your Engineering Journey<br><em>Starts Here!</em></h1>
