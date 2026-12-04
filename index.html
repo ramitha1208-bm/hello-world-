@@ -222,6 +222,32 @@ color:var(--muted);font-size:11px;display:flex;justify-content:space-between;gap
 </style>
 </head>
 <script src="profile.js"></script>
+
+<!-- Firebase SDK -->
+<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore-compat.js"></script>
+
+<script>
+  // Firebase configuration
+  const firebaseConfig = {
+    apiKey: "AIzaSyAJy_l0hgjd1Ob8cyQ0Yy8xaMLTAA8WkeI",
+    authDomain: "freshman-guide-5eafe.firebaseapp.com",
+    projectId: "freshman-guide-5eafe",
+    storageBucket: "freshman-guide-5eafe.firebasestorage.app",
+    messagingSenderId: "96404254379",
+    appId: "1:96404254379:web:8b40d590761de61d59d1ee"
+  };
+
+  // Initialize Firebase
+  firebase.initializeApp(firebaseConfig);
+
+  // Connect Authentication and Database
+  const auth = firebase.auth();
+  const db = firebase.firestore();
+
+  console.log("Freshman Guide Firebase connected!");
+</script>
 </body>
 </html>
 
